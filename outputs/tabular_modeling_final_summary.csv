@@ -1,0 +1,5 @@
+experiment,target,main_takeaway
+Fire Presence — Always Fire Baseline,fire_present,Naive baseline is very strong because validation set is dominated by fire-positive days.
+Fire Presence — Random Forest,fire_present,"High fire-class recall, but only slightly better than Always-Fire baseline."
+High Fire Activity — Random Forest Default Threshold,high_fire_activity,High precision but low recall; model misses many high-activity days.
+High Fire Activity — Random Forest Tuned Threshold 0.15,high_fire_activity,Improved high-activity recall and F1; better risk-oriented baseline.

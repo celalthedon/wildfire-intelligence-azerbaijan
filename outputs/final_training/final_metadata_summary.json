@@ -1,0 +1,10 @@
+{
+  "dataset_mode": "full",
+  "num_total_viirs_day_files_found": 3556,
+  "num_valid_samples": 3556,
+  "num_unique_events": 178,
+  "num_fire_present_days": 3079,
+  "fire_present_rate": 0.8658605174353206,
+  "mean_af_pct": 0.0015360011297392206,
+  "max_af_pct": 0.05888866291550855
+}

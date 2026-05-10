@@ -1,0 +1,33 @@
+{
+  "dataset_mode": "debug_subset",
+  "num_total_viirs_day_files_found": 3556,
+  "num_debug_events": 5,
+  "num_debug_samples": 106,
+  "train_events": [
+    "20562846",
+    "20700973",
+    "20701026"
+  ],
+  "val_events": [
+    "20568194"
+  ],
+  "test_events": [
+    "20702159"
+  ],
+  "num_train_samples": 41,
+  "num_val_samples": 38,
+  "num_test_samples": 27,
+  "image_size": 256,
+  "batch_size": 4,
+  "learning_rate": 0.0005,
+  "debug_epochs": 1,
+  "pos_weight": 20.0,
+  "best_debug_epoch": 1,
+  "best_debug_val_dice": 0.0007771350582084825,
+  "selected_threshold": 0.55,
+  "debug_test_positive_dice": 0.006012343466965278,
+  "debug_test_positive_iou": 0.0030293606438954717,
+  "debug_test_positive_precision": 0.003126622325428764,
+  "debug_test_positive_recall": 0.12966019268954632,
+  "note": "This is a debug subset run. Metrics are not final model performance."
+}

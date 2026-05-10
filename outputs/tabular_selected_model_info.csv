@@ -1,0 +1,2 @@
+selected_task,selected_model,selected_threshold,reason,validation_accuracy,validation_precision,validation_recall,validation_f1,validation_roc_auc
+high_fire_activity,Random Forest,0.15000000000000002,The high-fire-activity task is more informative than fire-present classification. The tuned threshold improves high-activity recall and F1 compared with the default threshold and outperforms the previous-day persistence baseline in recall and F1.,0.725,0.4482758620689655,0.6842105263157895,0.5416666666666666,0.7791199309749784

@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local caches and generated runtime data
+data/live_cache/
+outputs/dashboard/*.html
+cache/
+tmp/
+temp/
+logs/
+*.log
+
+# Large/raw datasets
+data/raw/
+data/external/
+data/interim/
+*.tif
+*.tiff
+*.nc
+*.hdf
+*.h5
+*.parquet
+
+# Model checkpoints and large binaries
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Local system/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

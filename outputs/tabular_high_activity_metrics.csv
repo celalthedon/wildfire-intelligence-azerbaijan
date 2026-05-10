@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,roc_auc
+Random Forest — High Fire Activity,0.8125,0.75,0.3157894736842105,0.4444444444444444,0.7791199309749784

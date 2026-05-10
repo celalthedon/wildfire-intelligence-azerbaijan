@@ -1,0 +1,2 @@
+threshold,all_dice,all_iou,all_precision,all_recall,positive_dice,positive_iou,positive_precision,positive_recall,num_test_samples,num_positive_test_samples
+0.6,0.5487854852239953,0.4532044223889079,0.6908963821478238,0.613568985336644,0.4921294218768914,0.37434539260419186,0.6672519152532808,0.5238031405706519,435,353

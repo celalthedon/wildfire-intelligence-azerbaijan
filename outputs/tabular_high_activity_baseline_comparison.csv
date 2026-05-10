@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc
+Always Low Activity,0.7625,0.0,0.0,0.0,
+Always High Activity,0.2375,0.2375,1.0,0.3838383838383838,
+Persistence: prev_high_fire_activity,0.7875,0.5625,0.47368421052631576,0.5142857142857142,
+Random Forest High Activity,0.8125,0.75,0.3157894736842105,0.4444444444444444,0.7791199309749784
